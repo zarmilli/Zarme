@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zarmé Atelier</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="icon cart">
+      <i data-feather="shopping-bag"></i>
+      <span class="cart-badge" id="cart-badge">0</span>
+    </div>
+
+    <div class="logo">
+  <span class="logo-main">Zarmé Atelier</span>
+  <span class="logo-line"></span>
+  <span class="logo-sub">EST. 2020</span>
+</div>
+
+
+    <div class="icon menu" id="menu-icon">
+      <i data-feather="menu"></i>
+    </div>
+  </nav>
+
+  <!-- Side Drawer -->
+  <div class="side-drawer" id="side-drawer">
+    <div class="drawer-header">
+      <span class="close-btn" id="close-drawer">&times;</span>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#mens">Mens</a></li>
+      <li><a href="#womens">Womens</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="auth-buttons">
+      <button class="btn-primary">Login</button>
+      <button class="btn-secondary">Sign Up</button>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <img src="public/hero-bg.jpg" alt="Zarmé Atelier Hero" class="hero-bg" />
+
+    <div class="hero-content">
+      <h1>Crafted in Precision. Defined by Elegance.</h1>
+      <p>Discover the essence of bespoke design, where every piece tells a story of mastery and grace.</p>
+      <button class="shop-btn" onclick="scrollToCollections()">SHOP NOW</button>
+    </div>
+  </section>
+
+  <!-- Discover Section -->
+  <section class="discover-section">
+    <div class="discover-content">
+      <p class="discover-subtext">A SCENT OF TRANQUILITY</p>
+      <h2 class="discover-title">ELHNON ODNUFMON</h2>
+
+      <div class="discover-card">
+        <div class="discover-overlay">
+          <div class="discover-card-content">
+            <h3>DISCOVER THE MAGIC OF ELHNON</h3>
+            <p>Immerse yourself in the essence of timeless allure — our new perfume range embodies sophistication in every note.</p>
+            <a href="#" class="discover-btn">EXPLORE NOW</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="shop-the-look">
+    <div class="stl-text-group">
+      <p class="stl-body">SHOP THE LOOK</p>
+      <h2 class="stl-title">SUMMER COLLECTION</h2>
+    </div>
+
+    <div class="stl-grid">
+      <div class="stl-item large">
+        <img src="public/cap-look2.jfif" alt="Look 1">
+      </div>
+
+      <div class="stl-item">
+        <img src="public/beige-cap-front-1.png" alt="Look 2">
+      </div>
+
+      <div class="stl-item">
+        <img src="public/brown-cap-side-2.png" alt="Look 3">
+      </div>
+    </div>
+
+    <div class="stl-footer">
+      <span class="stl-category">SUMMER CAPS</span>
+      <a href="#" class="stl-viewall">VIEW ALL</a>
+    </div>
+  </section>
+
+  <section class="range-section">
+  <div class="range-text-group">
+    <p class="range-body">OUR RANGE</p>
+    <h2 class="range-title">EXPLORE THE ESSENTIALS</h2>
+  </div>
+
+  <div class="range-grid">
+    <div class="range-item">
+      <img src="public/men-range.jfif" alt="Men's Range">
+      <a href="men.html" class="range-link">MEN</a>
+    </div>
+
+    <div class="range-item">
+      <img src="public/women-range.jfif" alt="Women's Range">
+      <a href="women.html" class="range-link">WOMEN</a>
+    </div>
+  </div>
+</section>
+
+  <section class="gallery-section">
+  <h2 class="gallery-title">GALLERY</h2>
+
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="public/gallery1.jfif" alt=""></div>
+    <div class="gallery-item"><img src="public/gallery2.jfif" alt=""></div>
+    <div class="gallery-item"><img src="public/gallery3.jfif" alt=""></div>
+    <div class="gallery-item"><img src="public/gallery4.jfif" alt=""></div>
+    <div class="gallery-item"><img src="public/gallery5.jfif" alt=""></div>
+    <div class="gallery-item"><img src="public/gallery6.jfif" alt=""></div>
+    <div class="gallery-item"><img src="public/gallery7.jfif" alt=""></div>
+    <div class="gallery-item"><img src="public/gallery8.jfif" alt=""></div>
+  </div>
+</section>
+
+
+  <!-- JS -->
+  <script src="script.js"></script>
+  <script>
+    feather.replace({ 'stroke-width': 1 });
+  </script>
+</body>
+</html>

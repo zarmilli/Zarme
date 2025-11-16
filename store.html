@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <title>Zarmé Atelier — Store</title>
+
+  <!-- FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Meddon&family=Playfair+Display+SC:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- FEATHER ICONS -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="store.css">
+</head>
+<body>
+
+  <!-- NAVBAR (same as homepage) -->
+  <nav class="navbar">
+    <div class="icon cart">
+      <i data-feather="shopping-bag"></i>
+      <span class="cart-badge" id="cart-badge">0</span>
+    </div>
+
+    <div class="logo">
+  <span class="logo-main">Zarmé Atelier</span>
+  <span class="logo-line"></span>
+  <span class="logo-sub">EST. 2020</span>
+</div>
+
+
+    <div class="icon menu" id="menu-icon">
+      <i data-feather="menu"></i>
+    </div>
+  </nav>
+
+  <!-- SIDEBAR -->
+  <!-- Side Drawer -->
+  <div class="side-drawer" id="side-drawer">
+    <div class="drawer-header">
+      <span class="close-btn" id="close-drawer">&times;</span>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#mens">Mens</a></li>
+      <li><a href="#womens">Womens</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="auth-buttons">
+      <button class="btn-primary">Login</button>
+      <button class="btn-secondary">Sign Up</button>
+    </div>
+  </div>
+
+  <section class="store-hero"></section>
+
+<h2 class="store-title">ALL PRODUCTS</h2>
+
+<section class="store-grid" id="product-grid"></section>
+
+  <!-- JS -->
+  <script src="store.js"></script>
+  <script>
+    feather.replace({ strokeWidth: 1 });
+  </script>
+</body>
+</html>

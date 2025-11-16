@@ -1,0 +1,616 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #111;
+  background-color: #fff;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "League Spartan", sans-serif;
+  text-transform: uppercase;
+  font-size: 1.7rem;
+  line-height: 1;
+  margin: 0;
+}
+
+.logo-main {
+  font-size: 1.7rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.logo-line {
+  width: 75%;
+  height: 1px;
+  background-color: #000;
+  margin-bottom: 4px;
+}
+
+.logo-sub {
+  font-family: "Roboto", sans-serif;
+  font-size: 0.65rem;
+  letter-spacing: 3px;
+  font-weight: 300;
+}
+
+
+.navbar .icon {
+  cursor: pointer;
+  position: relative;
+}
+
+.navbar .cart {
+  order: -1;
+}
+
+.navbar .icon i {
+  width: 24px;
+  height: 24px;
+  color: #111;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #111;
+  color: #fff;
+  font-size: 0.6rem;
+  border-radius: 50%;
+  padding: 2px 5px;
+  display: none;
+}
+
+/* Side Drawer */
+.side-drawer {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100vh;
+  background-color: #fff;
+  box-shadow: -4px 0 10px rgba(0, 0, 0, 0.1);
+  transition: right 0.3s ease;
+  z-index: 2000;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.side-drawer.active {
+  right: 0;
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.close-btn {
+  font-size: 2.5rem;
+  cursor: pointer;
+}
+
+.drawer-links {
+  list-style: none;
+  margin-top: 2rem;
+}
+
+.drawer-links li {
+  margin-bottom: 1.2rem;
+}
+
+.drawer-links a {
+  text-decoration: none;
+  color: #111;
+  font-family: 'Playfair Display SC', serif;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+  text-transform: uppercase;
+}
+
+.drawer-links a:hover {
+  color: #999;
+}
+
+/* Auth Buttons */
+.auth-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 2rem;
+}
+
+.btn-primary, .btn-secondary {
+  flex: 1;
+  padding: 0.7rem 0;
+  font-family: 'Playfair Display SC', serif;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid #111;
+  border-radius: 2px;
+}
+
+.btn-primary {
+  background: #111;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #333;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #111;
+}
+
+.btn-secondary:hover {
+  background: #f4f4f4;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  z-index: 1;
+  padding-bottom: 4rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  text-transform: uppercase;
+}
+
+.hero-content h1 {
+  font-family: 'Playfair Display SC', serif;
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.hero-content p {
+  font-size: 1rem;
+  font-weight: 300;
+  max-width: 500px;
+  margin: 0 auto 1.5rem auto;
+  line-height: 1.6;
+}
+
+.shop-btn {
+  background-color: #fff;
+  color: #111;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  font-family: 'Playfair Display SC', serif;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.shop-btn:hover {
+  background-color: #111;
+  color: #fff;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .logo-main {
+    font-size: 1.4rem;
+  }
+
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-content p {
+    font-size: 0.9rem;
+    max-width: 400px;
+  }
+
+  .shop-btn {
+    padding: 0.6rem 1.4rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-main {
+    font-size: 1.2rem;
+  }
+
+  .hero {
+    height: 100vh;
+  }
+
+  .hero-content {
+    padding-bottom: 5.5rem;
+  }
+
+  .hero-content h1 {
+    font-size: 1.2rem;
+  }
+
+  .hero-content p {
+    font-size: 0.9rem;
+    max-width: 400px;
+  }
+
+  .shop-btn {
+    padding: 0.6rem 1.4rem;
+    font-size: 0.85rem;
+  }
+}
+
+.discover-section {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 6rem 1rem;
+  font-family: 'Poppins', sans-serif;
+  text-transform: uppercase;
+}
+
+.discover-subtext {
+  font-size: 1rem;
+  letter-spacing: 2px;
+  color: #a8a8a8;
+  margin-bottom: 0.5rem;
+}
+
+.discover-title {
+  font-size: 2rem;
+  font-family: 'Playfair Display SC', serif;
+  color: #000;
+  margin-bottom: 3rem;
+  letter-spacing: 3px;
+}
+
+.discover-card {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  margin: 0 auto;
+  border-radius: 20px;
+  background-image: url('public/discover.jpg');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.discover-overlay {
+  background: rgba(0, 0, 0, 0);
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 4rem;
+}
+
+.discover-card-content {
+  color: #fff;
+  max-width: 900px;
+  text-align: center;
+  padding: 0 1.5rem;
+}
+
+.discover-card-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-family: 'Playfair Display SC', serif;
+  letter-spacing: 2px;
+}
+
+.discover-card-content p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.discover-btn {
+  background-color: #fff;
+  color: #111;
+  text-decoration: none;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  font-family: 'Playfair Display SC', serif;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.discover-btn:hover {
+  background: #333;
+  color: #fff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .discover-title {
+    font-size: 1.5rem;
+  }
+  .discover-card-content h3 {
+    font-size: 1.5rem;
+  }
+  .discover-card-content p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .discover-title {
+    font-size: 1.2rem;
+  }
+
+  .discover-subtext {
+    font-size: 0.9rem;
+  }
+
+  .discover-card-content h3 {
+    font-size: 1.5rem;
+  }
+  .discover-card-content p {
+    font-size: 0.9rem;
+  }
+}
+
+/* SHOP THE LOOK SECTION */
+.shop-the-look {
+  background: #ffffff;
+  padding: 2rem 0rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.stl-text-group {
+  margin-bottom: 2rem;
+}
+
+.stl-body {
+  font-family: "Roboto", sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.stl-title {
+  font-family: "Playfair Display SC", serif;
+  font-size: 2rem;
+  letter-spacing: 3px;
+}
+
+/* GRID: 3 PERFECT SQUARE IMAGES */
+.stl-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  margin: 0 1rem;
+}
+
+.stl-item {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* PERFECT SQUARE */
+}
+
+.stl-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* FIRST IMAGE SPANS TWO COLUMNS AND REMAINS SQUARE */
+.stl-item.large {
+  grid-column: 1 / 3;
+  aspect-ratio: 1 / 1;
+}
+
+
+/* FOOTER TEXT BELOW GRID */
+.stl-footer {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 1rem;
+  align-items: center;
+}
+
+.stl-category {
+  font-family: "Roboto", sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+}
+
+.stl-viewall {
+  font-family: "Roboto", sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .stl-title {
+    font-size: 1.5rem;
+  }
+
+  .stl-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .stl-title {
+    font-size: 1.2rem;
+  }
+}
+
+/* RANGE SECTION */
+.range-section {
+  background: #ffffff;
+  padding: 4rem 1rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.range-text-group {
+  margin-bottom: 2rem;
+}
+
+.range-body {
+  font-family: "Roboto", sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.range-title {
+  font-family: "Playfair Display SC", serif;
+  font-size: 2rem;
+  letter-spacing: 3px;
+}
+
+/* GRID */
+.range-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.range-item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.range-item img {
+  width: 100%;
+  aspect-ratio: 1 / 1.5; /* Square images */
+  object-fit: cover;
+  display: block;
+}
+
+/* TEXT BUTTON BELOW IMAGE — MINIMAL */
+.range-link {
+  margin-top: 0.8rem;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-decoration: none;
+  color: #000;
+  transition: opacity 0.2s ease;
+}
+
+.range-link:hover {
+  opacity: 0.6;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .range-title {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .range-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* GALLERY SECTION */
+.gallery-section {
+  width: 100%;
+  padding: 4rem 0;
+  background: #fff;
+  text-transform: uppercase;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.gallery-title {
+  text-align: center;
+  font-family: "Playfair Display SC", serif;
+  font-size: 2rem;
+  letter-spacing: 3px;
+  margin-bottom: 2rem;
+}
+
+/* GALLERY GRID */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+}
+
+.gallery-item {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* Perfect square images */
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-title {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zarmé Atelier — Product</title>
+
+  <!-- Supabase -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Meddon&family=Playfair+Display+SC:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Feather icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <link rel="stylesheet" href="product.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="icon cart">
+      <i data-feather="shopping-bag"></i>
+      <span class="cart-badge" id="cart-badge">0</span>
+    </div>
+
+    <a href="/" class="logo-link">
+      <div class="logo">
+        <span class="logo-main">Zarmé Atelier</span>
+        <span class="logo-line"></span>
+        <span class="logo-sub">EST. 2020</span>
+      </div>
+    </a>
+
+    <div class="icon menu" id="menu-icon">
+      <i data-feather="menu"></i>
+    </div>
+  </nav>
+
+  <!-- SIDE DRAWER -->
+  <div class="side-drawer" id="side-drawer">
+    <div class="drawer-header">
+      <span class="close-btn" id="close-drawer">&times;</span>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="/collections.html">Collections</a></li>
+      <li><a href="/men.html">Mens</a></li>
+      <li><a href="/women.html">Womens</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+    </ul>
+    <div class="auth-buttons">
+      <button class="btn-primary" id="login-btn">Login</button>
+      <button class="btn-secondary" id="signup-btn">Sign Up</button>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <main class="product-page">
+
+    <!-- LEFT COLUMN (sticky carousel) -->
+    <section class="product-media">
+      <div class="media-sticky">
+
+        <div class="carousel" id="carousel">
+
+          <!-- Images wrapper -->
+          <div class="carousel-track" id="carousel-track">
+            <!-- JS injects slides here -->
+          </div>
+
+          <!-- Loader -->
+          <div class="image-loader" id="image-loader">
+            <div class="spinner"></div>
+          </div>
+
+          <!-- Indicator -->
+          <div class="carousel-indicator" id="carousel-indicator">
+            <div class="indicator-track">
+              <div class="indicator-active" id="indicator-active"></div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- RIGHT COLUMN (product info) -->
+    <section class="product-details">
+      <div class="details-inner">
+
+        <h1 id="product-name">PRODUCT NAME</h1>
+
+        <!-- Accordion -->
+        <div class="accordion">
+          <div class="accordion-item">
+            <button class="accordion-header">Product Details</button>
+            <div class="accordion-content">
+              <div id="description-cell"></div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header">Featured Services</button>
+            <div class="accordion-content">
+              <div id="featured-cell"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BOTTOM STICKY BAR -->
+<div class="bottom-bar">
+  <div class="bottom-bar-content">
+    <div class="product-price" id="bottom-price">R 0</div>
+    <button class="add-to-cart-btn" id="add-to-cart-btn">ADD TO CART</button>
+  </div>
+</div>
+
+  <script src="product.js"></script>
+  <script>feather.replace({ 'stroke-width': 1 });</script>
+
+</body>
+</html>
