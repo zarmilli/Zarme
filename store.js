@@ -1,8 +1,3 @@
-// Supabase init
-const supabaseClient = supabase.createClient(
-  "https://tojuoimeuvlrlihqfhzr.supabase.co",
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRvanVvaW1ldXZscmxpaHFmaHpyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg0Nzk2NzAsImV4cCI6MjA3NDA1NTY3MH0.BsrmsXunO6JPeH5iq9Mz4sscl64WjEdtT1y0tYQIUsM"
-);
 
 // Burger menu
 const menuIcon = document.getElementById('menu-icon');

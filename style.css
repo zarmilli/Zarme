@@ -8,7 +8,7 @@
 body {
   font-family: 'Roboto', sans-serif;
   color: #111;
-  background-color: #fff;
+  background-color: #fffff0;
   overflow-x: hidden;
 }
 
@@ -18,67 +18,44 @@ body {
   position: fixed;
   top: 0;
   left: 0;
-  background-color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1rem 1rem;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-  z-index: 1000;
+  background: #fffff0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 1rem;
+  z-index: 1200;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
 }
-
+.logo-link { text-decoration: none; color: inherit; }
 .logo {
   display: flex;
   flex-direction: column;
   align-items: center;
+  color: #7e574a;
   font-family: "League Spartan", sans-serif;
   text-transform: uppercase;
   font-size: 1.7rem;
   line-height: 1;
   margin: 0;
 }
+.logo-main { font-size: 1.7rem; font-weight: 600; margin-bottom: 4px; }
+.logo-line { width: 75%; height: 1px; background-color: #7e574a; margin-bottom: 4px; }
+.logo-sub { font-family: "Roboto", sans-serif; font-size: 0.65rem; letter-spacing: 3px; font-weight: 300; }
 
-.logo-main {
-  font-size: 1.7rem;
-  font-weight: 600;
-  margin-bottom: 4px;
-}
+/* Responsive Adjustments for logo */
+@media (max-width: 768px) { .logo-main { font-size: 1.4rem; } }
+@media (max-width: 480px) { .logo-main { font-size: 1.2rem; } }
 
-.logo-line {
-  width: 75%;
-  height: 1px;
-  background-color: #000;
-  margin-bottom: 4px;
-}
-
-.logo-sub {
-  font-family: "Roboto", sans-serif;
-  font-size: 0.65rem;
-  letter-spacing: 3px;
-  font-weight: 300;
-}
-
-
-.navbar .icon {
-  cursor: pointer;
+.icon.cart {
   position: relative;
 }
 
-.navbar .cart {
-  order: -1;
-}
-
-.navbar .icon i {
-  width: 24px;
-  height: 24px;
-  color: #111;
-}
-
+/* cart badge */
 .cart-badge {
   position: absolute;
   top: -6px;
-  right: -10px;
-  background: #111;
+  right: -6px;
+  background: #7e574a;
   color: #fff;
   font-size: 0.6rem;
   border-radius: 50%;
@@ -225,7 +202,7 @@ body {
 }
 
 .shop-btn {
-  background-color: #fff;
+  background-color: #fffff0;
   color: #111;
   border: none;
   padding: 0.8rem 1.8rem;
@@ -237,7 +214,7 @@ body {
 
 .shop-btn:hover {
   background-color: #111;
-  color: #fff;
+  color: #ffffff;
 }
 
 /* Responsive Adjustments */
@@ -307,7 +284,7 @@ body {
 .discover-title {
   font-size: 2rem;
   font-family: 'Playfair Display SC', serif;
-  color: #000;
+  color: #7e574a;
   margin-bottom: 3rem;
   letter-spacing: 3px;
 }
@@ -318,7 +295,7 @@ body {
   height: 90vh;
   margin: 0 auto;
   border-radius: 20px;
-  background-image: url('public/discover.jpg');
+  background-image: url('public/discover2.jpg');
   background-size: cover;
   background-position: center;
   overflow: hidden;
@@ -336,7 +313,7 @@ body {
 }
 
 .discover-card-content {
-  color: #fff;
+  color: #7e574a;
   max-width: 900px;
   text-align: center;
   padding: 0 1.5rem;
@@ -356,8 +333,8 @@ body {
 }
 
 .discover-btn {
-  background-color: #fff;
-  color: #111;
+  background-color: #7e574a;
+  color: #fffff0;
   text-decoration: none;
   border: none;
   padding: 0.8rem 1.8rem;
@@ -417,6 +394,7 @@ body {
 .stl-body {
   font-family: "Roboto", sans-serif;
   font-size: 0.9rem;
+  color: #a8a8a8;
   letter-spacing: 2px;
   margin-bottom: 0.5rem;
 }
@@ -424,6 +402,7 @@ body {
 .stl-title {
   font-family: "Playfair Display SC", serif;
   font-size: 2rem;
+  color: #7e574a;
   letter-spacing: 3px;
 }
 
@@ -467,6 +446,7 @@ body {
   font-family: "Roboto", sans-serif;
   font-size: 0.85rem;
   letter-spacing: 1.5px;
+  color: #7e574a;
 }
 
 .stl-viewall {
@@ -474,7 +454,7 @@ body {
   font-size: 0.85rem;
   letter-spacing: 1.5px;
   text-decoration: none;
-  color: #000;
+  color: #7e574a;
 }
 
 @media (max-width: 768px) {
@@ -495,7 +475,7 @@ body {
 
 /* RANGE SECTION */
 .range-section {
-  background: #ffffff;
+  background: #fffff0;
   padding: 4rem 1rem;
   text-align: center;
   text-transform: uppercase;
@@ -510,11 +490,13 @@ body {
   font-size: 0.9rem;
   letter-spacing: 2px;
   margin-bottom: 0.5rem;
+  color: #a8a8a8;
 }
 
 .range-title {
   font-family: "Playfair Display SC", serif;
   font-size: 2rem;
+  color: #7e574a;
   letter-spacing: 3px;
 }
 
@@ -545,7 +527,7 @@ body {
   font-size: 0.9rem;
   letter-spacing: 2px;
   text-decoration: none;
-  color: #000;
+  color: #7e574a;
   transition: opacity 0.2s ease;
 }
 
@@ -567,11 +549,71 @@ body {
   }
 }
 
+.collections-section {
+  padding: 40px 0px;
+}
+
+.collections-title {
+  font-size: 24px;
+  font-family: "Playfair Display SC", serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #7e574a;
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.collections-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+.collection-item {
+  position: relative;
+  width: 100%;
+  padding-bottom: 100%; /* Square */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.collection-item span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 20px;
+  text-transform: uppercase;
+  font-family: "Roboto", sans-serif;
+  letter-spacing: 1px;
+  text-shadow: 0 3px 6px rgba(0,0,0,0.4);
+  pointer-events: none;
+}
+
+
+/* Mobile: 2 per row */
+@media (max-width: 768px) {
+  .collections-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .collection-item span {
+    font-size: 16px;
+  }
+}
+
 /* GALLERY SECTION */
 .gallery-section {
   width: 100%;
   padding: 4rem 0;
-  background: #fff;
+  background: #fffff0;
   text-transform: uppercase;
   padding-left: 1rem;
   padding-right: 1rem;
@@ -613,4 +655,55 @@ body {
   .gallery-title {
     font-size: 1.5rem;
   }
+}
+
+.site-footer {
+  background: #f3e9d7; /* soft beige */
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 1.4rem;
+  font-family: "League Spartan", sans-serif;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.footer-links {
+  display: flex;
+  text-transform: uppercase;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 30px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;   /* ← LEFT ALIGN LIST TEXT */
+}
+
+.footer-links ul li {
+  margin: 8px 0;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  transition: opacity 0.2s ease;
+}
+
+.footer-links ul li a:hover {
+  opacity: 0.6;
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #555;
+  margin-top: 20px;
+  text-transform: uppercase;
 }

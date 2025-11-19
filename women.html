@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <title>Zarmé Atelier — Women</title>
+
+  <!-- FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Meddon&family=Playfair+Display+SC:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- FEATHER ICONS -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="women.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="icon cart">
+      <i data-feather="shopping-bag"></i>
+      <span class="cart-badge" id="cart-badge">0</span>
+    </div>
+
+    <a href="/" class="logo-link">
+      <div class="logo">
+        <span class="logo-main">Zarmé Atelier</span>
+        <span class="logo-line"></span>
+        <span class="logo-sub">REDEFINE</span>
+      </div>
+    </a>
+
+    <div class="icon menu" id="menu-icon">
+      <i data-feather="menu"></i>
+    </div>
+  </nav>
+
+  <!-- SIDEBAR -->
+  <div class="side-drawer" id="side-drawer">
+    <div class="drawer-header">
+      <span class="close-btn" id="close-drawer">&times;</span>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="store.html">all products</a></li>
+      <li><a href="store.html">elhnon odnufmon</a></li>
+      <li><a href="men.html">Mens</a></li>
+      <li><a href="women.html">Womens</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="auth-buttons">
+      <button class="btn-primary">Login</button>
+      <button class="btn-secondary">Sign Up</button>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="men-hero"></section>
+
+  <section class="collection-text">
+    <h2>woMEN’S COLLECTION</h2>
+    <p>Discover our refined range curated for the modern man — featuring timeless silhouettes, premium fabrics, and signature Zarmé Atelier detailing.</p>
+  </section>
+
+  <!-- GRID -->
+  <section class="store-grid" id="product-grid"></section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-logo">ZARMÉ ATELIER</div>
+
+    <div class="footer-links">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="men.html">Men</a></li>
+        <li><a href="women.html">Women</a></li>
+        <li><a href="#">Elhnon Odnufmon</a></li>
+      </ul>
+
+      <ul>
+        <li><a href="store.html">store</a></li>
+        <li><a href="contact.html">profile</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-copy">
+      © 2025 Zarmé Atelier. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="women.js"></script>
+  <script src="auth-shared.js"></script>
+  <script> feather.replace({ strokeWidth: 1 }); </script>
+
+</body>
+</html>

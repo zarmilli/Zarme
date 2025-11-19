@@ -18,67 +18,44 @@ body {
   position: fixed;
   top: 0;
   left: 0;
-  background-color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1rem 1rem;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-  z-index: 1000;
+  background: #fffff0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 1rem;
+  z-index: 1200;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
 }
-
+.logo-link { text-decoration: none; color: inherit; }
 .logo {
   display: flex;
   flex-direction: column;
   align-items: center;
+  color: #7e574a;
   font-family: "League Spartan", sans-serif;
   text-transform: uppercase;
   font-size: 1.7rem;
   line-height: 1;
   margin: 0;
 }
+.logo-main { font-size: 1.7rem; font-weight: 600; margin-bottom: 4px; }
+.logo-line { width: 75%; height: 1px; background-color: #7e574a; margin-bottom: 4px; }
+.logo-sub { font-family: "Roboto", sans-serif; font-size: 0.65rem; letter-spacing: 3px; font-weight: 300; }
 
-.logo-main {
-  font-size: 1.7rem;
-  font-weight: 600;
-  margin-bottom: 4px;
-}
+/* Responsive Adjustments for logo */
+@media (max-width: 768px) { .logo-main { font-size: 1.4rem; } }
+@media (max-width: 480px) { .logo-main { font-size: 1.2rem; } }
 
-.logo-line {
-  width: 75%;
-  height: 1px;
-  background-color: #000;
-  margin-bottom: 4px;
-}
-
-.logo-sub {
-  font-family: "Roboto", sans-serif;
-  font-size: 0.65rem;
-  letter-spacing: 3px;
-  font-weight: 300;
-}
-
-
-.navbar .icon {
-  cursor: pointer;
+.icon.cart {
   position: relative;
 }
 
-.navbar .cart {
-  order: -1;
-}
-
-.navbar .icon i {
-  width: 24px;
-  height: 24px;
-  color: #111;
-}
-
+/* cart badge */
 .cart-badge {
   position: absolute;
   top: -6px;
-  right: -10px;
-  background: #111;
+  right: -6px;
+  background: #7e574a;
   color: #fff;
   font-size: 0.6rem;
   border-radius: 50%;
@@ -326,4 +303,55 @@ body {
 .product-price {
   font-size: 0.85rem;
   margin-top: 3px;
+}
+
+.site-footer {
+  background: #f3e9d7; /* soft beige */
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 1.4rem;
+  font-family: "League Spartan", sans-serif;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.footer-links {
+  display: flex;
+  text-transform: uppercase;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 30px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;   /* ← LEFT ALIGN LIST TEXT */
+}
+
+.footer-links ul li {
+  margin: 8px 0;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1rem;
+  transition: opacity 0.2s ease;
+}
+
+.footer-links ul li a:hover {
+  opacity: 0.6;
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #555;
+  margin-top: 20px;
+  text-transform: uppercase;
 }

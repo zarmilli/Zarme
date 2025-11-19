@@ -17,19 +17,20 @@
 </head>
 <body>
 
-  <!-- NAVBAR (same as homepage) -->
+  <!-- NAVBAR -->
   <nav class="navbar">
     <div class="icon cart">
       <i data-feather="shopping-bag"></i>
       <span class="cart-badge" id="cart-badge">0</span>
     </div>
 
-    <div class="logo">
-  <span class="logo-main">Zarmé Atelier</span>
-  <span class="logo-line"></span>
-  <span class="logo-sub">EST. 2020</span>
-</div>
-
+    <a href="/" class="logo-link">
+      <div class="logo">
+        <span class="logo-main">Zarmé Atelier</span>
+        <span class="logo-line"></span>
+        <span class="logo-sub">REDEFINE</span>
+      </div>
+    </a>
 
     <div class="icon menu" id="menu-icon">
       <i data-feather="menu"></i>
@@ -60,8 +61,33 @@
 
 <section class="store-grid" id="product-grid"></section>
 
+<footer class="site-footer">
+  <div class="footer-logo">ZARMÉ ATELIER</div>
+
+  <div class="footer-links">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="men.html">Men</a></li>
+      <li><a href="women.html">Women</a></li>
+      <li><a href="#">Elhnon Odnufmon</a></li>
+    </ul>
+
+    <ul>
+      <li><a href="store.html">store</a></li>
+      <li><a href="contact.html">profile</a></li>
+      <li><a href="terms.html">Terms of Service</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-copy">
+    © 2025 Zarmé Atelier. All rights reserved.
+  </div>
+</footer>
+
   <!-- JS -->
   <script src="store.js"></script>
+  <script src="auth-shared.js"></script>
   <script>
     feather.replace({ strokeWidth: 1 });
   </script>

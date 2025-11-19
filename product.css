@@ -6,7 +6,7 @@ html, body { height: 100%; }
 body {
   font-family: 'Roboto', sans-serif;
   color: #111;
-  background: #fff;
+  background: #fffff0;
   -webkit-font-smoothing:antialiased;
 }
 
@@ -16,7 +16,7 @@ body {
   position: fixed;
   top: 0;
   left: 0;
-  background: #fff;
+  background: #fffff0;
   display:flex;
   align-items:center;
   justify-content:space-between;
@@ -29,6 +29,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
+  color: #7e574a;
   font-family: "League Spartan", sans-serif;
   text-transform: uppercase;
   font-size: 1.7rem;
@@ -36,19 +37,23 @@ body {
   margin: 0;
 }
 .logo-main { font-size: 1.7rem; font-weight: 600; margin-bottom: 4px; }
-.logo-line { width: 75%; height: 1px; background-color: #000; margin-bottom: 4px; }
+.logo-line { width: 75%; height: 1px; background-color: #7e574a; margin-bottom: 4px; }
 .logo-sub { font-family: "Roboto", sans-serif; font-size: 0.65rem; letter-spacing: 3px; font-weight: 300; }
 
 /* Responsive Adjustments for logo */
 @media (max-width: 768px) { .logo-main { font-size: 1.4rem; } }
 @media (max-width: 480px) { .logo-main { font-size: 1.2rem; } }
 
+.icon.cart {
+  position: relative;
+}
+
 /* cart badge */
 .cart-badge {
   position: absolute;
   top: -6px;
-  right: -10px;
-  background: #111;
+  right: -6px;
+  background: #7e574a;
   color: #fff;
   font-size: 0.6rem;
   border-radius: 50%;
@@ -146,6 +151,8 @@ body {
   display: grid;
   grid-template-columns: 1fr;
   gap: 0;
+  margin-top: 72px; /* account for navbar height */
+  min-height: calc(100vh - 72px);
 }
 
 /* Left media block (carousel) */
@@ -252,6 +259,10 @@ body {
   font-size: 1.8rem;
   margin-bottom: 1rem;
   letter-spacing:1px;
+}
+
+@media (max-width: 480px) {
+  #product-name { font-size: 1.2rem; }
 }
 
 /* Accordion */
@@ -364,11 +375,11 @@ body {
   }
 
   .product-price {
-    font-size: 1rem;
+    font-size: 1.5rem;
   }
 
   .add-to-cart-btn {
-    width: 120px; /* smaller width on mobile */
+    width: 150px; /* smaller width on mobile */
     padding: 0.8rem 0.8rem;
     font-size: 0.95rem;
   }

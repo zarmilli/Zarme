@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Zarmé Atelier</title>
+  <link rel="icon" type="image/png" href="public/beige-cap-front-cover.png" />
+  <meta name="description" content="Zarmé Atelier - Crafting Elegance Since 2020" />
+  <meta name="keywords" content="Zarmé, Atelier, Fashion, Clothing, Perfume, Elhnon Odnufmon, Menswear, Womenswear" />
+  <meta name="author" content="Zarmé Atelier" />
+  <meta name="theme-color" content="#fffff0" />
+
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
@@ -15,19 +21,20 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Navbar -->
+  <!-- NAVBAR -->
   <nav class="navbar">
     <div class="icon cart">
       <i data-feather="shopping-bag"></i>
       <span class="cart-badge" id="cart-badge">0</span>
     </div>
 
-    <div class="logo">
-  <span class="logo-main">Zarmé Atelier</span>
-  <span class="logo-line"></span>
-  <span class="logo-sub">EST. 2020</span>
-</div>
-
+    <a href="/" class="logo-link">
+      <div class="logo">
+        <span class="logo-main">Zarmé Atelier</span>
+        <span class="logo-line"></span>
+        <span class="logo-sub">REDEFINE</span>
+      </div>
+    </a>
 
     <div class="icon menu" id="menu-icon">
       <i data-feather="menu"></i>
@@ -40,14 +47,20 @@
       <span class="close-btn" id="close-drawer">&times;</span>
     </div>
     <ul class="drawer-links">
-      <li><a href="#collections">Collections</a></li>
-      <li><a href="#mens">Mens</a></li>
-      <li><a href="#womens">Womens</a></li>
+      <li><a href="store.html">Shop all</a></li>
+      <li><a href="elhnon.html">Elhnon Odnufmon</a></li>
+      <li><a href="men.html">Mens</a></li>
+      <li><a href="women.html">Womens</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="auth-buttons">
-      <button class="btn-primary">Login</button>
-      <button class="btn-secondary">Sign Up</button>
+      <button class="btn-primary" onclick="window.location.href='login.html'">
+        Login
+      </button>
+
+      <button class="btn-secondary" onclick="window.location.href='signup.html'">
+        Sign Up
+      </button>
     </div>
   </div>
 
@@ -73,7 +86,7 @@
           <div class="discover-card-content">
             <h3>DISCOVER THE MAGIC OF ELHNON</h3>
             <p>Immerse yourself in the essence of timeless allure — our new perfume range embodies sophistication in every note.</p>
-            <a href="#" class="discover-btn">EXPLORE NOW</a>
+            <a href="elhnon.html" class="discover-btn">EXPLORE NOW</a>
           </div>
         </div>
       </div>
@@ -88,7 +101,7 @@
 
     <div class="stl-grid">
       <div class="stl-item large">
-        <img src="public/cap-look2.jfif" alt="Look 1">
+        <img src="public/cap-look3.jfif" alt="Look 1">
       </div>
 
       <div class="stl-item">
@@ -102,7 +115,7 @@
 
     <div class="stl-footer">
       <span class="stl-category">SUMMER CAPS</span>
-      <a href="#" class="stl-viewall">VIEW ALL</a>
+      <a href="store.html" class="stl-viewall">VIEW ALL</a>
     </div>
   </section>
 
@@ -125,6 +138,32 @@
   </div>
 </section>
 
+  <section class="collections-section" id="collections-section">
+  <h2 class="collections-title">Collections</h2>
+
+  <div class="collections-grid">
+    <div class="collection-item" onclick="openCollection('elhnon.html')" 
+         style="background-image: url('public/gallery9.jfif');">
+      <span>Essentials</span>
+    </div>
+
+    <div class="collection-item" onclick="openCollection('men.html')" 
+         style="background-image: url('public/gallery5.jfif');">
+      <span>Men</span>
+    </div>
+
+    <div class="collection-item" onclick="openCollection('women.html')" 
+         style="background-image: url('public/gallery2.jfif');">
+      <span>Women</span>
+    </div>
+
+    <div class="collection-item" onclick="openCollection('sports.html')" 
+         style="background-image: url('public/gallery10.jfif');">
+      <span>Sports</span>
+    </div>
+  </div>
+</section>
+
   <section class="gallery-section">
   <h2 class="gallery-title">GALLERY</h2>
 
@@ -140,8 +179,33 @@
   </div>
 </section>
 
+  <footer class="site-footer">
+  <div class="footer-logo">ZARMÉ ATELIER</div>
+
+  <div class="footer-links">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="men.html">Men</a></li>
+      <li><a href="women.html">Women</a></li>
+      <li><a href="#">Elhnon Odnufmon</a></li>
+    </ul>
+
+    <ul>
+      <li><a href="store.html">store</a></li>
+      <li><a href="contact.html">profile</a></li>
+      <li><a href="terms.html">Terms of Service</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-copy">
+    © 2025 Zarmé Atelier. All rights reserved.
+  </div>
+</footer>
 
   <!-- JS -->
+   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="auth-shared.js"></script>
   <script src="script.js"></script>
   <script>
     feather.replace({ 'stroke-width': 1 });
